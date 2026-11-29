@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.2
+nltk>=3.9
+gensim>=4.3.3
+pyLDAvis>=3.4.1
+tqdm>=4.66
+notebook>=7.2
